@@ -1,10 +1,12 @@
-word = input("Enter a word: ") or "python"
-print("Word = ",word)
-print("Length = ",len(word))
+word=input("Enter a word:" ) or "python"
 
-characters = list(word)
-print("Characters in the given word:",characters)
+print("Word:",word)
+print("Length of the word:",len(word))
 
-pairs = list(zip(characters,characters[1:]))
+Characters=list(word)
 
-print("Adjacent Pair:",pairs)
+print("Characters in the given word:",Characters)
+
+pairs=list(zip(Characters,Characters[1:]))
+
+print("Adjacent pairs:",pairs)
